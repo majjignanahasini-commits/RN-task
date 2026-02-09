@@ -1,0 +1,77 @@
+#top{
+     background-image:url("bgi.jpg");
+    background-size:cover;
+    background-repeat:no-repeat; 
+    height:100vh;
+    display:flex;
+  
+}
+#nit{
+    height:100px;
+    width:120px;
+    background-size:contain;
+    background-image:url("dgp.jpg");
+    margin-left:200px;
+
+}
+#logo{
+    height:100px;
+    width:120px;
+    background-size:contain;
+    background-image:url("logo1.jpg");
+}
+#title{
+    text-align:center;
+    font-family:georgia;
+    margin-left:200px;
+}
+#title1{
+    font-family:Georgia;
+}
+#second{
+    background-image:url("tbgi2.jpg");
+    background-size:cover;
+    background-repeat:no-repeat; 
+    height:100vh;
+}
+#ev1{
+    background-image:url("event2.jpeg");
+    height:300px;
+    width:300px;
+    margin-top:10px;
+    background-size:cover;
+    margin-left:100px;
+}
+#ev2{
+    background-image:url("event.jpeg");
+    height:350px;
+    width:400px;
+    margin-top:10px;
+    margin-left:400px;
+    background-size:cover;
+}
+.abtev{
+    font-family:cursive;
+    font-size:25px;
+    color:white;
+    text-align:left;
+    margin-left:100px;
+    margin-top:80px;
+}
+#logos{
+    display:flex;
+    margin-left:638px;
+    margin-top:10px;
+}
+.logo{
+    margin-left:20px;
+}
+.con{
+    margin-top:20px;
+    color:white;
+    text-align:center;
+}
+#event1,#event2{
+    display:flex;
+}
+
